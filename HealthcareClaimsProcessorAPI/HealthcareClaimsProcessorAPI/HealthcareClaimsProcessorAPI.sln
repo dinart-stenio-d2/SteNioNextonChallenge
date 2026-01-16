@@ -1,0 +1,73 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimsProcessorAPI", "..\src\Presentation\ClaimsProcessorAPI\ClaimsProcessorAPI.csproj", "{594DA461-3628-4833-9856-BBCE798C7009}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Claims.Processor.Application", "..\src\Healthcare.Claims.Processor.Application\Healthcare.Claims.Processor.Application.csproj", "{F2F95228-4228-41E7-81ED-45A42B54BB4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Claims.Processor.Data", "..\src\Healthcare.Claims.Processor.Data\Healthcare.Claims.Processor.Data.csproj", "{0E78B846-F391-4FAE-B45D-844A37A359DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Claims.Processor.Domain", "..\src\Healthcare.Claims.Processor.Domain\Healthcare.Claims.Processor.Domain.csproj", "{1322E507-9C66-443D-ACEB-2619C48A342F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Claims.Processor.Infra", "..\src\Healthcare.Claims.Processor.Infra\Healthcare.Claims.Processor.Infra.csproj", "{7317C104-3E3D-49E8-82FE-3CB4A0863A37}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Claims.Processor.SharedKernel", "..\src\SharedKernel\Healthcare.Claims.Processor.SharedKernel\Healthcare.Claims.Processor.SharedKernel.csproj", "{C6889886-B6D5-4307-AD78-9FD4880C42E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Claims.Processor.IntegrationTests", "..\Tests\Healthcare.Claims.Processor.IntegrationTests\Healthcare.Claims.Processor.IntegrationTests.csproj", "{72BE0914-CAE0-4553-9734-CE7C06582E7F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Claims.Processor.UnitTests", "..\Tests\Healthcare.Claims.Processor.UnitTests\Healthcare.Claims.Processor.UnitTests.csproj", "{F6556AC9-B035-44A4-9FE1-2F4AC6D63B27}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Claims.Processor.IoC", "..\src\Healthcare.Claims.Processor.IoC\Healthcare.Claims.Processor.IoC.csproj", "{2450FE1F-053A-4596-A8C4-EC0B2FE1791D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{594DA461-3628-4833-9856-BBCE798C7009}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{594DA461-3628-4833-9856-BBCE798C7009}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{594DA461-3628-4833-9856-BBCE798C7009}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{594DA461-3628-4833-9856-BBCE798C7009}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2F95228-4228-41E7-81ED-45A42B54BB4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2F95228-4228-41E7-81ED-45A42B54BB4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2F95228-4228-41E7-81ED-45A42B54BB4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2F95228-4228-41E7-81ED-45A42B54BB4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E78B846-F391-4FAE-B45D-844A37A359DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E78B846-F391-4FAE-B45D-844A37A359DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E78B846-F391-4FAE-B45D-844A37A359DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E78B846-F391-4FAE-B45D-844A37A359DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1322E507-9C66-443D-ACEB-2619C48A342F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1322E507-9C66-443D-ACEB-2619C48A342F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1322E507-9C66-443D-ACEB-2619C48A342F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1322E507-9C66-443D-ACEB-2619C48A342F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7317C104-3E3D-49E8-82FE-3CB4A0863A37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7317C104-3E3D-49E8-82FE-3CB4A0863A37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7317C104-3E3D-49E8-82FE-3CB4A0863A37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7317C104-3E3D-49E8-82FE-3CB4A0863A37}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6889886-B6D5-4307-AD78-9FD4880C42E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6889886-B6D5-4307-AD78-9FD4880C42E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6889886-B6D5-4307-AD78-9FD4880C42E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6889886-B6D5-4307-AD78-9FD4880C42E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72BE0914-CAE0-4553-9734-CE7C06582E7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72BE0914-CAE0-4553-9734-CE7C06582E7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72BE0914-CAE0-4553-9734-CE7C06582E7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72BE0914-CAE0-4553-9734-CE7C06582E7F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6556AC9-B035-44A4-9FE1-2F4AC6D63B27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6556AC9-B035-44A4-9FE1-2F4AC6D63B27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6556AC9-B035-44A4-9FE1-2F4AC6D63B27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6556AC9-B035-44A4-9FE1-2F4AC6D63B27}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2450FE1F-053A-4596-A8C4-EC0B2FE1791D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2450FE1F-053A-4596-A8C4-EC0B2FE1791D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2450FE1F-053A-4596-A8C4-EC0B2FE1791D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2450FE1F-053A-4596-A8C4-EC0B2FE1791D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D7868C4D-2819-42BA-BF6B-B536E39D7D99}
+	EndGlobalSection
+EndGlobal

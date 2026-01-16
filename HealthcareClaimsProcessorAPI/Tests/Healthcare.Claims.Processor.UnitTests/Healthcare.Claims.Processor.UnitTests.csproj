@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+	<PackageReference Include="Bogus" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Healthcare.Claims.Processor.Application\Healthcare.Claims.Processor.Application.csproj" />
+    <ProjectReference Include="..\..\src\Healthcare.Claims.Processor.Data\Healthcare.Claims.Processor.Data.csproj" />
+    <ProjectReference Include="..\..\src\Healthcare.Claims.Processor.Domain\Healthcare.Claims.Processor.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Healthcare.Claims.Processor.IoC\Healthcare.Claims.Processor.IoC.csproj" />
+    <ProjectReference Include="..\..\src\Presentation\ClaimsProcessorAPI\ClaimsProcessorAPI.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+</Project>
